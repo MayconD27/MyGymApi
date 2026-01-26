@@ -10,3 +10,5 @@ Route::get('/fichaTreino', [FichaTreino::class, "index"]);
 Route::post('/fichaTreino', [FichaTreino::class, 'show']);
 Route::get('/treino', [Treino::class, 'index']);
 Route::get('/user', [User::class, 'index']);
+Route::get('/user/{id}', [User::class, 'show']);
+Route::put('/user/{id}', [User::class, 'update']);
